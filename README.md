@@ -2,79 +2,54 @@
 
 # 🐢⚡ KAME
 
-### I build free tools that make AI agents faster and harder to stop.
+### Your AI agent keeps answering when an API key hits its limit.
 
-[![KAME API key rotation](https://img.shields.io/badge/KAME-free%20API%20key%20rotation-2ea44f.svg)](https://github.com/Kame696/kame-api-rotation)
-[![Discord](https://img.shields.io/badge/discord-kame055856-5865F2.svg)](#-say-hello)
-[![License: MIT](https://img.shields.io/badge/everything-MIT-green.svg)](#)
+[![Hermes](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-hermes?label=KAME%20for%20Hermes&style=social)](https://github.com/Kame696/kame-api-rotation-for-hermes)
+[![Agent Zero](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-agent-zero?label=KAME%20for%20Agent%20Zero&style=social)](https://github.com/Kame696/kame-api-rotation-for-agent-zero)
+[![License: MIT](https://img.shields.io/badge/free-MIT-green.svg)](https://github.com/Kame696/kame-api-rotation)
 
 </div>
 
----
+I build **KAME API Rotation**, a free plugin for **Hermes Agent** and **Agent Zero**.
 
-## 🔑 KAME — the best free API key rotation for AI agents
+Give it several API keys and models. When one is refused or slow, it uses another, by itself. It runs inside your agent: no proxy, no account, no telemetry.
 
-Join the quota of many API keys, projects and accounts into one. Your agent owns fifteen API keys and uses one. That one hits a rate limit, a daily
-quota or an "overloaded" provider, and the turn ends while fourteen healthy keys sit
-there untouched. **KAME uses all of them:** the healthiest key for every call, the next
-key when a call fails, and — if you keep a list of fallback models — the next model when
-your provider is busy. Your agent keeps going.
+| Without it | With KAME |
+|---|---|
+| The agent stops on a rate limit (`429`, quota) | It moves to your next key |
+| A slow or overloaded model leaves you waiting | Your next model is asked too; the first answer wins |
+| One refusal, and you read error messages | It reads the error and decides: wait, another key, or another model |
 
-| | Repository | What it is |
+### ⚡ Get it
+
+| Your agent | Where | Version |
 |---|---|---|
-| 🏠 | **[kame-api-rotation](https://github.com/Kame696/kame-api-rotation)** | Start here: what KAME does and which port to install |
-| 🅰️ | **[kame-api-rotation-for-agent-zero](https://github.com/Kame696/kame-api-rotation-for-agent-zero)** | The Agent Zero plugin — **[v1.9.1.5](https://github.com/Kame696/kame-api-rotation-for-agent-zero/releases/latest)** |
-| 🅷 | **[kame-api-rotation-for-hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | The Hermes Agent plugin — **[v1.9.1.5](https://github.com/Kame696/kame-api-rotation-for-hermes/releases/latest)** |
+| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.6](https://github.com/Kame696/kame-api-rotation-for-hermes/releases/latest) |
+| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.6](https://github.com/Kame696/kame-api-rotation-for-agent-zero/releases/latest) |
 
-**What you get, on both:**
+Not sure which one? [Start here](https://github.com/Kame696/kame-api-rotation).
 
-- ⚡ **Every key used.** The least-loaded healthy key per call; a refused call moves to the next key at once.
-- 🧠 **Every error read, never guessed.** The provider's own retry time, per-minute vs daily quota, out-of-credit, a revoked key — 82 providers learned from their own documentation.
-- 🔀 **Your fallback models, one big pool.** Every reply starts on the model you picked; a busy, spent or slow one hands the reply on in seconds - to your main model, then the rest of your list.
-- 🏎️ **Speed first.** A late reply races a backup key, then the next model — the first to answer is shown; a cut answer is continued, not restarted. Median reply on a bad Gemini day: 2.6 s.
-- 👀 **You see what happened.** Which model answered each reply and how long it took; a live panel with every key, every rest, every switch.
-- 🔒 **Free, MIT, no telemetry.** Keys never leave your machine and never appear in a log.
+### 🤖 Made for you, and for your agent
 
-No provider allowlist anywhere: every decision is made on the evidence in the response,
-so a provider that does not exist yet is already covered.
+Your agent is a user of KAME too. It knows how many keys are free and which models are busy, and it can look up which model gave each answer. Ask it **"how are my keys?"**. It never sees a key.
 
 ---
 
 ## 🧪 What else is coming
 
-I work on two things besides rotation, and they will land here as they become worth
-other people's time:
+- **Chemistry**: the field I come from, and the reason I care whether a long run survives the night.
+- **AI agents**: what makes one reliable enough to leave alone.
 
-- **Chemistry** — the field I actually come from, and the reason I care whether a long
-  unattended run survives the night.
-- **AI agents** — the tooling around them: what makes one reliable enough to leave
-  alone, and what quietly makes one useless.
-
-Nothing ships here until it has been run against something real. Every project above
-was built while using it daily and fixed from its own logs.
-
----
+Nothing ships here until I have used it myself and fixed it from its own logs.
 
 ## 👋 Say hello
 
-**Discord** — `kame055856`
+**Discord**: `kame055856`. A bug, a log that looks wrong, an idea: all welcome. If a plugin of mine broke your agent, I would rather hear it than not.
 
-Bug report, a log that looks wrong, or an idea for a port to another host: all welcome.
-If a plugin of mine broke your agent, I would genuinely rather hear it than not.
-
----
-
-## ⭐ Like it?
-
-Free, MIT, nothing to upsell — written by one person against a real free tier, on real
-quotas that really run out. A ⭐ costs nothing and helps someone else find the fix for a
-problem they are currently blaming on themselves.
-
----
+⭐ If KAME saved you a wait, a star helps the next person find it.
 
 <div align="center">
 
-*Not affiliated with Agent Zero or Nous Research. Just a person with too many API keys
-and not enough quota.*
+<sub>Not affiliated with Agent Zero or Nous Research. Just a person with too many API keys and not enough quota.</sub>
 
 </div>
