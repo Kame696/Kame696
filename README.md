@@ -46,7 +46,7 @@ Nothing ships here until I have used it myself and fixed it from its own logs.
 
 ## 👋 Say hello
 
-**Discord**: `kame055856`. A bug, a log that looks wrong, an idea: all welcome. If a plugin of mine broke your agent, I would rather hear it than not.
+**Discord**: [`kame055856`](https://discord.com/users/92623334981775360). A bug, a log that looks wrong, an idea: all welcome. If a plugin of mine broke your agent, I would rather hear it than not.
 
 ⭐ If KAME saved you a wait, a star helps the next person find it.
 
