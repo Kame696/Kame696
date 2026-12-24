@@ -2,7 +2,7 @@
 
 # 🐢⚡ KAME
 
-### Your AI agent keeps answering when an API key hits its limit.
+### Free API key rotation for AI agents. When one key hits its limit, another answers.
 
 [![Hermes](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-hermes?label=KAME%20for%20Hermes&style=social)](https://github.com/Kame696/kame-api-rotation-for-hermes)
 [![Agent Zero](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-agent-zero?label=KAME%20for%20Agent%20Zero&style=social)](https://github.com/Kame696/kame-api-rotation-for-agent-zero)
