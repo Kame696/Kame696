@@ -26,8 +26,8 @@ Give it several API keys and models. When one is refused or slow, it uses anothe
 
 | Your agent | Where | Version |
 |---|---|---|
-| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes/releases/latest) |
-| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero/releases/latest) |
+| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes) |
+| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero) |
 
 Not sure which one? [Start here](https://github.com/Kame696/kame-api-rotation).
 
