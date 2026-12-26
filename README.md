@@ -12,7 +12,7 @@
 
 </div>
 
-https://github.com/user-attachments/assets/a4cf81e4-baa8-4f71-8804-079d2c8f0695
+https://github.com/user-attachments/assets/0f37a666-7e6b-4938-be6f-efc2443b9e27
 
 I build **KAME API Rotation**, a free plugin for **Hermes Agent** and **Agent Zero**.
 
