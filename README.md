@@ -2,35 +2,37 @@
 
 # 🐢⚡ KAME
 
+**K**ey-**A**ware **M**anagement **E**ngine · API Rotation
+
 ### Free API key rotation for AI agents. When one key hits its limit, another answers.
 
 [![Hermes](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-hermes?label=KAME%20for%20Hermes&style=social)](https://github.com/Kame696/kame-api-rotation-for-hermes)
 [![Agent Zero](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-agent-zero?label=KAME%20for%20Agent%20Zero&style=social)](https://github.com/Kame696/kame-api-rotation-for-agent-zero)
-[![License: MIT](https://img.shields.io/badge/free-MIT-green.svg)](https://github.com/Kame696/kame-api-rotation)
+[![License: MIT](https://img.shields.io/badge/free-MIT-green.svg)](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/LICENSE)
 
 </div>
+
+https://github.com/user-attachments/assets/a4cf81e4-baa8-4f71-8804-079d2c8f0695
 
 I build **KAME API Rotation**, a free plugin for **Hermes Agent** and **Agent Zero**.
 
 Give it several API keys and models. When one is refused or slow, it uses another, by itself. It runs inside your agent: no proxy, no account, no telemetry.
 
-| When… | Without it | Plain round-robin | With KAME |
-|---|---|---|---|
-| **A key hits its limit** | The agent stops | Next key, healthy or not | **A healthy key; the other rests** |
-| **One model ran out** | The agent stops | Swaps keys blindly | **Same key, next model** |
-| **The model is slow** | You wait | You wait | **Asks another too; the first wins** |
-| **Every key is at its limit** | An error | An error | **Waits for the first one back** |
+| When… | Without KAME | With KAME |
+|---|---|---|
+| **A key hits its limit** | The agent stops | **A healthy key; the other rests** |
+| **One model ran out** | The agent stops | **Same key, next model** |
+| **The model is slow** | You wait | **Asks another too; the first wins** |
+| **Every key is at its limit** | An error | **Waits for the first one back** |
 
-<sub>Plain round-robin: keys used in order, with no memory of which one was refused.</sub>
+Plain round-robin is not enough: it uses your keys in order, does not remember which one was refused, and waits with you when a model is slow.
 
 ### ⚡ Get it
 
 | Your agent | Where | Version |
 |---|---|---|
-| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes) |
-| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero) |
-
-Not sure which one? [Start here](https://github.com/Kame696/kame-api-rotation).
+| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes/releases/latest) |
+| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero/releases/latest) |
 
 ### 🤖 Made for you, and for your agent
 
