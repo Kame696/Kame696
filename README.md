@@ -31,8 +31,8 @@ Plain round-robin is not enough: it uses your keys in order, does not remember w
 
 | Your agent | Where | Version |
 |---|---|---|
-| **Hermes** | Capabilities → Plugins → **API Rotation** → Install · [page](https://github.com/Kame696/kame-api-rotation-for-hermes) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes/releases/latest) |
-| **Agent Zero** | Plugins → Plugin Hub → search **KAME** · [page](https://github.com/Kame696/kame-api-rotation-for-agent-zero) | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero/releases/latest) |
+| **[Hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | Capabilities → Plugins → **API Rotation** → Install | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/CHANGELOG.md) |
+| **[Agent Zero](https://github.com/Kame696/kame-api-rotation-for-agent-zero)** | Plugins → Plugin Hub → search **KAME** | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-agent-zero/blob/main/CHANGELOG.md) |
 
 ### 🤖 Made for you, and for your agent
 
