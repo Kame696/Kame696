@@ -18,14 +18,7 @@ I build **KAME API Rotation**, a free plugin for **Hermes Agent** and **Agent Ze
 
 Give it several API keys and models. When one is refused or slow, it uses another, by itself. It runs inside your agent: no proxy, no account, no telemetry.
 
-| When… | Without KAME | With KAME |
-|---|---|---|
-| **A key hits its limit** | The agent stops | **A healthy key; the other rests** |
-| **One model ran out** | The agent stops | **Same key, next model** |
-| **The model is slow** | You wait | **Asks another too; the first wins** |
-| **Every key is at its limit** | An error | **Waits for the first one back** |
-
-Plain round-robin is not enough: it uses your keys in order, does not remember which one was refused, and waits with you when a model is slow.
+<p align="center"><img src="https://raw.githubusercontent.com/Kame696/kame-api-rotation/main/assets/kame-compare-2.png" alt="Plain rotation just swaps keys. KAME learns from the errors. No rotation, plain round-robin and KAME, side by side. A key hits its limit: a healthy key answers and the other rests. One model ran out: same key, next model. The model is slow: KAME asks another too and the first wins. Every key is at its limit: it waits for the first one back. It learns each model's pace, its requests a day, and which model fails." width="720" /></p>
 
 ### ⚡ Get it
 
