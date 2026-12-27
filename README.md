@@ -6,8 +6,8 @@
 
 ### Free API key rotation for AI agents. When one key hits its limit, another answers.
 
-[![Hermes](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-hermes?label=KAME%20for%20Hermes&style=social)](https://github.com/Kame696/kame-api-rotation-for-hermes)
-[![Agent Zero](https://img.shields.io/github/stars/Kame696/kame-api-rotation-for-agent-zero?label=KAME%20for%20Agent%20Zero&style=social)](https://github.com/Kame696/kame-api-rotation-for-agent-zero)
+[![KAME for Hermes](https://img.shields.io/badge/KAME-for_Hermes-purple.svg)](https://github.com/Kame696/kame-api-rotation-for-hermes)
+[![KAME for Agent Zero](https://img.shields.io/badge/KAME-for_Agent_Zero-blue.svg)](https://github.com/Kame696/kame-api-rotation-for-agent-zero)
 [![License: MIT](https://img.shields.io/badge/free-MIT-green.svg)](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/LICENSE)
 
 </div>
