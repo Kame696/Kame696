@@ -24,12 +24,12 @@ Give it several API keys and models. When one is refused or slow, it uses anothe
 
 | Your agent | Where | Version |
 |---|---|---|
-| **[Hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | Capabilities → Plugins → **API Rotation** → Install | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/CHANGELOG.md) |
+| **[Hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | Hermes Market → Plugins → **API Rotation** → Install | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/CHANGELOG.md) |
 | **[Agent Zero](https://github.com/Kame696/kame-api-rotation-for-agent-zero)** | Plugins → Plugin Hub → search **KAME** | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-agent-zero/blob/main/CHANGELOG.md) |
 
-### 🤖 Made for you, and for your agent
+### 🤖 Your agent knows too
 
-Your agent is a user of KAME too. It knows how many keys are free and which models are busy, and it can look up which model gave each answer. Ask it **"how are my keys?"**. It never sees a key.
+Ask it **"how are my keys?"**. It knows how many are free, which models are busy and which one gave each answer. It never sees a key.
 
 ---
 
