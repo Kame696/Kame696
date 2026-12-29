@@ -22,8 +22,8 @@ Give it several API keys and models. When one is refused or slow, it uses anothe
 
 | Your agent | Where | Version |
 |---|---|---|
-| **[Hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | Hermes Market → Plugins → **API Rotation** → Install | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-hermes)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/CHANGELOG.md) |
-| **[Agent Zero](https://github.com/Kame696/kame-api-rotation-for-agent-zero)** | Plugins → Plugin Hub → search **KAME** | [v1.9.1.7](https://github.com/Kame696/kame-api-rotation-for-agent-zero)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-agent-zero/blob/main/CHANGELOG.md) |
+| **[Hermes](https://github.com/Kame696/kame-api-rotation-for-hermes)** | Hermes Market → Plugins → **API Rotation** → Install | [v1.9.1.8](https://github.com/Kame696/kame-api-rotation-for-hermes)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-hermes/blob/main/CHANGELOG.md) |
+| **[Agent Zero](https://github.com/Kame696/kame-api-rotation-for-agent-zero)** | Plugins → Plugin Hub → search **KAME** | [v1.9.1.8](https://github.com/Kame696/kame-api-rotation-for-agent-zero)<br>[changelog](https://github.com/Kame696/kame-api-rotation-for-agent-zero/blob/main/CHANGELOG.md) |
 
 ### 🤖 Your agent knows too
 
